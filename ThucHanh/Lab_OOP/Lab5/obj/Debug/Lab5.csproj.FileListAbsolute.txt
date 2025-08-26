@@ -1,0 +1,17 @@
+C:\LapTrinhHuongDoiTuong\Lab5\bin\Debug\Lab5.exe.config
+C:\LapTrinhHuongDoiTuong\Lab5\bin\Debug\Lab5.exe
+C:\LapTrinhHuongDoiTuong\Lab5\bin\Debug\Lab5.pdb
+C:\LapTrinhHuongDoiTuong\Lab5\obj\Debug\Lab5.csproj.AssemblyReference.cache
+C:\LapTrinhHuongDoiTuong\Lab5\obj\Debug\Lab5.Form1.resources
+C:\LapTrinhHuongDoiTuong\Lab5\obj\Debug\Lab5.Properties.Resources.resources
+C:\LapTrinhHuongDoiTuong\Lab5\obj\Debug\Lab5.csproj.GenerateResource.cache
+C:\LapTrinhHuongDoiTuong\Lab5\obj\Debug\Lab5.csproj.CoreCompileInputs.cache
+C:\LapTrinhHuongDoiTuong\Lab5\obj\Debug\Lab5.exe
+C:\LapTrinhHuongDoiTuong\Lab5\obj\Debug\Lab5.pdb
+C:\LapTrinhHuongDoiTuong\Lab5\obj\Debug\Lab5.Bai2.resources
+C:\LapTrinhHuongDoiTuong\Lab5\obj\Debug\Lab5.Bai4.resources
+C:\LapTrinhHuongDoiTuong\LAB5\obj\Debug\Lab5.Bai3.resources
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\ThucHanh\Lab_OOP\Lab5\obj\Debug\Lab5.csproj.AssemblyReference.cache
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\ThucHanh\Lab_OOP\Lab5\obj\Debug\Lab5.exe.config
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\ThucHanh\Lab_OOP\Lab5\obj\Debug\Lab5.exe
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\ThucHanh\Lab_OOP\Lab5\obj\Debug\Lab5.pdb

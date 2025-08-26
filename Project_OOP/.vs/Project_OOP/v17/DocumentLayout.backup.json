@@ -1,0 +1,132 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\Project_OOP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{765AA013-1DE2-4C34-8338-027A0CFFFBE0}|TetrisGame\\TetrisGame.csproj|d:\\ntu\\cntt\\code\\object_oriented_programming\\project_oop\\tetrisgame\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{765AA013-1DE2-4C34-8338-027A0CFFFBE0}|TetrisGame\\TetrisGame.csproj|solutionrelative:tetrisgame\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{765AA013-1DE2-4C34-8338-027A0CFFFBE0}|TetrisGame\\TetrisGame.csproj|d:\\ntu\\cntt\\code\\object_oriented_programming\\project_oop\\tetrisgame\\gamestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{765AA013-1DE2-4C34-8338-027A0CFFFBE0}|TetrisGame\\TetrisGame.csproj|solutionrelative:tetrisgame\\gamestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{765AA013-1DE2-4C34-8338-027A0CFFFBE0}|TetrisGame\\TetrisGame.csproj|d:\\ntu\\cntt\\code\\object_oriented_programming\\project_oop\\tetrisgame\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{765AA013-1DE2-4C34-8338-027A0CFFFBE0}|TetrisGame\\TetrisGame.csproj|solutionrelative:tetrisgame\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{765AA013-1DE2-4C34-8338-027A0CFFFBE0}|TetrisGame\\TetrisGame.csproj|d:\\ntu\\cntt\\code\\object_oriented_programming\\project_oop\\tetrisgame\\blockqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{765AA013-1DE2-4C34-8338-027A0CFFFBE0}|TetrisGame\\TetrisGame.csproj|solutionrelative:tetrisgame\\blockqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{765AA013-1DE2-4C34-8338-027A0CFFFBE0}|TetrisGame\\TetrisGame.csproj|d:\\ntu\\cntt\\code\\object_oriented_programming\\project_oop\\tetrisgame\\zblock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{765AA013-1DE2-4C34-8338-027A0CFFFBE0}|TetrisGame\\TetrisGame.csproj|solutionrelative:tetrisgame\\zblock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{765AA013-1DE2-4C34-8338-027A0CFFFBE0}|TetrisGame\\TetrisGame.csproj|d:\\ntu\\cntt\\code\\object_oriented_programming\\project_oop\\tetrisgame\\tblock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{765AA013-1DE2-4C34-8338-027A0CFFFBE0}|TetrisGame\\TetrisGame.csproj|solutionrelative:tetrisgame\\tblock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{765AA013-1DE2-4C34-8338-027A0CFFFBE0}|TetrisGame\\TetrisGame.csproj|d:\\ntu\\cntt\\code\\object_oriented_programming\\project_oop\\tetrisgame\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{765AA013-1DE2-4C34-8338-027A0CFFFBE0}|TetrisGame\\TetrisGame.csproj|solutionrelative:tetrisgame\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\Project_OOP\\TetrisGame\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "TetrisGame\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\Project_OOP\\TetrisGame\\MainWindow.xaml.cs",
+              "RelativeToolTip": "TetrisGame\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAAAMoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-18T23:14:59.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TBlock.cs",
+              "DocumentMoniker": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\Project_OOP\\TetrisGame\\TBlock.cs",
+              "RelativeDocumentMoniker": "TetrisGame\\TBlock.cs",
+              "ToolTip": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\Project_OOP\\TetrisGame\\TBlock.cs",
+              "RelativeToolTip": "TetrisGame\\TBlock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T14:19:56.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ZBlock.cs",
+              "DocumentMoniker": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\Project_OOP\\TetrisGame\\ZBlock.cs",
+              "RelativeDocumentMoniker": "TetrisGame\\ZBlock.cs",
+              "ToolTip": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\Project_OOP\\TetrisGame\\ZBlock.cs",
+              "RelativeToolTip": "TetrisGame\\ZBlock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T14:21:11.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BlockQueue.cs",
+              "DocumentMoniker": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\Project_OOP\\TetrisGame\\BlockQueue.cs",
+              "RelativeDocumentMoniker": "TetrisGame\\BlockQueue.cs",
+              "ToolTip": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\Project_OOP\\TetrisGame\\BlockQueue.cs",
+              "RelativeToolTip": "TetrisGame\\BlockQueue.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T14:31:11.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Position.cs",
+              "DocumentMoniker": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\Project_OOP\\TetrisGame\\Position.cs",
+              "RelativeDocumentMoniker": "TetrisGame\\Position.cs",
+              "ToolTip": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\Project_OOP\\TetrisGame\\Position.cs",
+              "RelativeToolTip": "TetrisGame\\Position.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-28T14:40:50.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameState.cs",
+              "DocumentMoniker": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\Project_OOP\\TetrisGame\\GameState.cs",
+              "RelativeDocumentMoniker": "TetrisGame\\GameState.cs",
+              "ToolTip": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\Project_OOP\\TetrisGame\\GameState.cs",
+              "RelativeToolTip": "TetrisGame\\GameState.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAAADQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-19T00:07:13.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\Project_OOP\\TetrisGame\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "TetrisGame\\MainWindow.xaml",
+              "ToolTip": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\Project_OOP\\TetrisGame\\MainWindow.xaml",
+              "RelativeToolTip": "TetrisGame\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-28T08:17:17.574Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

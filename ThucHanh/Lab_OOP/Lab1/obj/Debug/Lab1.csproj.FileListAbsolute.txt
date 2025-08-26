@@ -1,0 +1,7 @@
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\ThucHanh\Lab_OOP\Lab1\bin\Debug\Lab1.exe.config
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\ThucHanh\Lab_OOP\Lab1\bin\Debug\Lab1.exe
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\ThucHanh\Lab_OOP\Lab1\bin\Debug\Lab1.pdb
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\ThucHanh\Lab_OOP\Lab1\obj\Debug\Lab1.csproj.AssemblyReference.cache
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\ThucHanh\Lab_OOP\Lab1\obj\Debug\Lab1.csproj.CoreCompileInputs.cache
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\ThucHanh\Lab_OOP\Lab1\obj\Debug\Lab1.exe
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\ThucHanh\Lab_OOP\Lab1\obj\Debug\Lab1.pdb

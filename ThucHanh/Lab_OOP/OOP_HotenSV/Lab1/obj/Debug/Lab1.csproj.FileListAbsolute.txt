@@ -1,0 +1,14 @@
+D:\OOP_HotenSV\Lab1\bin\Debug\Lab1.exe.config
+D:\OOP_HotenSV\Lab1\bin\Debug\Lab1.exe
+D:\OOP_HotenSV\Lab1\bin\Debug\Lab1.pdb
+D:\OOP_HotenSV\Lab1\obj\Debug\Lab1.csproj.AssemblyReference.cache
+D:\OOP_HotenSV\Lab1\obj\Debug\Lab1.csproj.CoreCompileInputs.cache
+D:\OOP_HotenSV\Lab1\obj\Debug\Lab1.exe
+D:\OOP_HotenSV\Lab1\obj\Debug\Lab1.pdb
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\OOP_HotenSV\Lab1\bin\Debug\Lab1.exe.config
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\OOP_HotenSV\Lab1\bin\Debug\Lab1.exe
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\OOP_HotenSV\Lab1\bin\Debug\Lab1.pdb
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\OOP_HotenSV\Lab1\obj\Debug\Lab1.csproj.AssemblyReference.cache
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\OOP_HotenSV\Lab1\obj\Debug\Lab1.csproj.CoreCompileInputs.cache
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\OOP_HotenSV\Lab1\obj\Debug\Lab1.exe
+D:\NTU\CNTT\CODE\Object_Oriented_Programming\OOP_HotenSV\Lab1\obj\Debug\Lab1.pdb

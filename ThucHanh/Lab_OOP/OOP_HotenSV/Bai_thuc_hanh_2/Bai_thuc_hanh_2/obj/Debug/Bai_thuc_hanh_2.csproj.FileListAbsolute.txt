@@ -1,0 +1,6 @@
+D:\CODE\c#\Bai_thuc_hanh\Bai_thuc_hanh_2\bin\Debug\Bai_thuc_hanh_2.exe
+D:\CODE\c#\Bai_thuc_hanh\Bai_thuc_hanh_2\bin\Debug\Bai_thuc_hanh_2.pdb
+D:\CODE\c#\Bai_thuc_hanh\Bai_thuc_hanh_2\obj\Debug\Bai_thuc_hanh_2.csproj.AssemblyReference.cache
+D:\CODE\c#\Bai_thuc_hanh\Bai_thuc_hanh_2\obj\Debug\Bai_thuc_hanh_2.csproj.CoreCompileInputs.cache
+D:\CODE\c#\Bai_thuc_hanh\Bai_thuc_hanh_2\obj\Debug\Bai_thuc_hanh_2.exe
+D:\CODE\c#\Bai_thuc_hanh\Bai_thuc_hanh_2\obj\Debug\Bai_thuc_hanh_2.pdb

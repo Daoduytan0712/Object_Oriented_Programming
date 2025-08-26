@@ -1,0 +1,150 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\ThucHanh\\Lab_OOP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{019706E3-4E22-4DB8-AA0E-A210EE93D7BB}|Lab7\\Lab7.csproj|D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\ThucHanh\\Lab_OOP\\lab7\\vexebus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{019706E3-4E22-4DB8-AA0E-A210EE93D7BB}|Lab7\\Lab7.csproj|solutionrelative:lab7\\vexebus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{019706E3-4E22-4DB8-AA0E-A210EE93D7BB}|Lab7\\Lab7.csproj|d:\\ntu\\cntt\\code\\object_oriented_programming\\thuchanh\\lab_oop\\lab7\\maytinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{019706E3-4E22-4DB8-AA0E-A210EE93D7BB}|Lab7\\Lab7.csproj|solutionrelative:lab7\\maytinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A9EA951-DAD7-4FD3-893E-302C8CB41B8F}|Lab6\\Lab6.csproj|D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\ThucHanh\\Lab_OOP\\lab6\\vexebus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A9EA951-DAD7-4FD3-893E-302C8CB41B8F}|Lab6\\Lab6.csproj|solutionrelative:lab6\\vexebus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A9EA951-DAD7-4FD3-893E-302C8CB41B8F}|Lab6\\Lab6.csproj|D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\ThucHanh\\Lab_OOP\\lab6\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A9EA951-DAD7-4FD3-893E-302C8CB41B8F}|Lab6\\Lab6.csproj|solutionrelative:lab6\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A9EA951-DAD7-4FD3-893E-302C8CB41B8F}|Lab6\\Lab6.csproj|D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\ThucHanh\\Lab_OOP\\lab6\\maytinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A9EA951-DAD7-4FD3-893E-302C8CB41B8F}|Lab6\\Lab6.csproj|solutionrelative:lab6\\maytinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{019706E3-4E22-4DB8-AA0E-A210EE93D7BB}|Lab7\\Lab7.csproj|D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\ThucHanh\\Lab_OOP\\lab7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{019706E3-4E22-4DB8-AA0E-A210EE93D7BB}|Lab7\\Lab7.csproj|solutionrelative:lab7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A9EA951-DAD7-4FD3-893E-302C8CB41B8F}|Lab6\\Lab6.csproj|D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\ThucHanh\\Lab_OOP\\lab6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A9EA951-DAD7-4FD3-893E-302C8CB41B8F}|Lab6\\Lab6.csproj|solutionrelative:lab6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A9EA951-DAD7-4FD3-893E-302C8CB41B8F}|Lab6\\Lab6.csproj|D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\ThucHanh\\Lab_OOP\\lab6\\xemay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A9EA951-DAD7-4FD3-893E-302C8CB41B8F}|Lab6\\Lab6.csproj|solutionrelative:lab6\\xemay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Shape.cs",
+              "DocumentMoniker": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\ThucHanh\\Lab_OOP\\Lab6\\Shape.cs",
+              "RelativeDocumentMoniker": "Lab6\\Shape.cs",
+              "ToolTip": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\ThucHanh\\Lab_OOP\\Lab6\\Shape.cs",
+              "RelativeToolTip": "Lab6\\Shape.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAYwIwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T23:23:43.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MayTinh.cs",
+              "DocumentMoniker": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\ThucHanh\\Lab_OOP\\Lab6\\MayTinh.cs",
+              "RelativeDocumentMoniker": "Lab6\\MayTinh.cs",
+              "ToolTip": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\ThucHanh\\Lab_OOP\\Lab6\\MayTinh.cs",
+              "RelativeToolTip": "Lab6\\MayTinh.cs",
+              "ViewState": "AgIAAKkAAAAAAAAAAAAkwMEAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T23:00:04.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MayTinh.cs",
+              "DocumentMoniker": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\ThucHanh\\Lab_OOP\\Lab7\\MayTinh.cs",
+              "RelativeDocumentMoniker": "Lab7\\MayTinh.cs",
+              "ToolTip": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\ThucHanh\\Lab_OOP\\Lab7\\MayTinh.cs",
+              "RelativeToolTip": "Lab7\\MayTinh.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T22:28:00.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VeXeBus.cs",
+              "DocumentMoniker": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\ThucHanh\\Lab_OOP\\Lab7\\VeXeBus.cs",
+              "RelativeDocumentMoniker": "Lab7\\VeXeBus.cs",
+              "ToolTip": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\ThucHanh\\Lab_OOP\\Lab7\\VeXeBus.cs",
+              "RelativeToolTip": "Lab7\\VeXeBus.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAmwBUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T14:44:13.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\ThucHanh\\Lab_OOP\\Lab7\\Program.cs",
+              "RelativeDocumentMoniker": "Lab7\\Program.cs",
+              "ToolTip": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\ThucHanh\\Lab_OOP\\Lab7\\Program.cs",
+              "RelativeToolTip": "Lab7\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T18:58:43.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VeXeBus.cs",
+              "DocumentMoniker": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\ThucHanh\\Lab_OOP\\Lab6\\VeXeBus.cs",
+              "RelativeDocumentMoniker": "Lab6\\VeXeBus.cs",
+              "ToolTip": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\ThucHanh\\Lab_OOP\\Lab6\\VeXeBus.cs",
+              "RelativeToolTip": "Lab6\\VeXeBus.cs",
+              "ViewState": "AgIAAEsBAAAAAAAAAAAQwEoBAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T13:24:55.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\ThucHanh\\Lab_OOP\\Lab6\\Program.cs",
+              "RelativeDocumentMoniker": "Lab6\\Program.cs",
+              "ToolTip": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\ThucHanh\\Lab_OOP\\Lab6\\Program.cs",
+              "RelativeToolTip": "Lab6\\Program.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwDsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T17:21:12.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "XeMay.cs",
+              "DocumentMoniker": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\ThucHanh\\Lab_OOP\\Lab6\\XeMay.cs",
+              "RelativeDocumentMoniker": "Lab6\\XeMay.cs",
+              "ToolTip": "D:\\NTU\\CNTT\\CODE\\Object_Oriented_Programming\\ThucHanh\\Lab_OOP\\Lab6\\XeMay.cs",
+              "RelativeToolTip": "Lab6\\XeMay.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T13:24:31.451Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

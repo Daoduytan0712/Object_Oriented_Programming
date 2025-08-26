@@ -1,0 +1,14 @@
+E:\OOP_HotenSV\Lab2_t4\bin\Debug\net8.0\Lab2_t4.exe
+E:\OOP_HotenSV\Lab2_t4\bin\Debug\net8.0\Lab2_t4.deps.json
+E:\OOP_HotenSV\Lab2_t4\bin\Debug\net8.0\Lab2_t4.runtimeconfig.json
+E:\OOP_HotenSV\Lab2_t4\bin\Debug\net8.0\Lab2_t4.dll
+E:\OOP_HotenSV\Lab2_t4\bin\Debug\net8.0\Lab2_t4.pdb
+E:\OOP_HotenSV\Lab2_t4\obj\Debug\net8.0\Lab2_t4.GeneratedMSBuildEditorConfig.editorconfig
+E:\OOP_HotenSV\Lab2_t4\obj\Debug\net8.0\Lab2_t4.AssemblyInfoInputs.cache
+E:\OOP_HotenSV\Lab2_t4\obj\Debug\net8.0\Lab2_t4.AssemblyInfo.cs
+E:\OOP_HotenSV\Lab2_t4\obj\Debug\net8.0\Lab2_t4.csproj.CoreCompileInputs.cache
+E:\OOP_HotenSV\Lab2_t4\obj\Debug\net8.0\Lab2_t4.dll
+E:\OOP_HotenSV\Lab2_t4\obj\Debug\net8.0\refint\Lab2_t4.dll
+E:\OOP_HotenSV\Lab2_t4\obj\Debug\net8.0\Lab2_t4.pdb
+E:\OOP_HotenSV\Lab2_t4\obj\Debug\net8.0\Lab2_t4.genruntimeconfig.cache
+E:\OOP_HotenSV\Lab2_t4\obj\Debug\net8.0\ref\Lab2_t4.dll

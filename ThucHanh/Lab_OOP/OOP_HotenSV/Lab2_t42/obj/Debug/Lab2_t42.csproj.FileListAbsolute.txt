@@ -1,0 +1,7 @@
+E:\OOP_HotenSV\Lab2_t42\bin\Debug\Lab2_t42.exe.config
+E:\OOP_HotenSV\Lab2_t42\bin\Debug\Lab2_t42.exe
+E:\OOP_HotenSV\Lab2_t42\bin\Debug\Lab2_t42.pdb
+E:\OOP_HotenSV\Lab2_t42\obj\Debug\Lab2_t42.csproj.AssemblyReference.cache
+E:\OOP_HotenSV\Lab2_t42\obj\Debug\Lab2_t42.csproj.CoreCompileInputs.cache
+E:\OOP_HotenSV\Lab2_t42\obj\Debug\Lab2_t42.exe
+E:\OOP_HotenSV\Lab2_t42\obj\Debug\Lab2_t42.pdb
